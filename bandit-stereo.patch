@@ -1,0 +1,12 @@
+diff --git a/simple_inference.py b/simple_inference.py
+--- a/simple_inference.py
++++ b/simple_inference.py
+@@ -18,6 +18,6 @@
+-def create_model(stems, fs=48000):
++def create_model(stems, fs=48000, in_channels=1):
+     """Create Bandit model"""
+     model = Bandit(
+-        in_channels=1,  # Model trained on mono, but uses treat_channel_as_feature
++        in_channels=in_channels,
+         stems=stems,
+         band_type="musical",

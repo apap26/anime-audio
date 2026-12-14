@@ -1,0 +1,20 @@
+# Separate uvr-env with read-only access to BandIt's torch 2.5.1+cu118 runtime.
+# Install with --no-deps; shared numerical/audio dependencies come from BandIt.
+audio-separator==0.30.2
+numpy==1.26.4
+onnxruntime==1.18.0
+onnx==1.17.0
+onnx2torch==1.5.15
+samplerate==0.1.0
+beartype==0.18.5
+ml-collections==1.1.0
+resampy==0.4.3
+pydub==0.25.1
+rotary-embedding-torch==0.6.5
+protobuf==4.25.8
+absl-py==2.3.1
+coloredlogs==15.0.1
+humanfriendly==10.0
+flatbuffers==25.9.23
+pillow==10.4.0
+# Separately: torchvision==0.20.1+cu118 from https://download.pytorch.org/whl/cu118

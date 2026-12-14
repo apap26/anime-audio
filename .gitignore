@@ -1,0 +1,23 @@
+# Publish only the desktop tool, training code and tests from this workspace.
+/*
+!/.gitignore
+!/README.md
+!/bandit-stereo.patch
+!/start_original_tool.sh
+!/requirements-uvr.txt
+!/original_tool/
+!/finetune_bandit_*.py
+!/stereo_bandit.py
+!/prepare_subtraction.py
+!/test_finetune_*.py
+!/test_stereo_bandit.py
+!/test_prepare_subtraction.py
+/original_tool/*.desktop
+__pycache__/
+*.pyc
+*.log
+.env*
+*apikey*
+*.wav
+*.ckpt
+*.onnx
